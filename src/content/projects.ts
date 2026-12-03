@@ -164,14 +164,91 @@ export const projects: Project[] = [
     stack: ['React', 'Laravel', 'PHP', 'MySQL', 'REST APIs'],
   },
   {
+    id: 'scanner',
+    name: {
+      en: 'Scanner: first-person office game and 3D website',
+      es: 'Scanner: juego de oficina en primera persona y sitio web 3D',
+    },
+    context: { en: 'Solo project · 2026', es: 'Proyecto personal · 2026' },
+    challenge: {
+      en: 'Render a first-person 3D office as ASCII art and bring it to the web as an interactive scene.',
+      es: 'Renderizar una oficina 3D en primera persona con arte ASCII y llevarla a la web como escena interactiva.',
+    },
+    approach: {
+      en: [
+        'Built the game in Godot 4 and wrote a custom shader that renders the 3D scene with ASCII characters.',
+        'Built the 3D website with Three.js, TypeScript, Vite and WebAudio, with keyboard navigation and a strict content security policy.',
+      ],
+      es: [
+        'Construí el juego en Godot 4 y programé un shader que dibuja la escena 3D con caracteres ASCII.',
+        'Construí el sitio 3D con Three.js, TypeScript, Vite y WebAudio, con navegación por teclado y una política de seguridad de contenido estricta.',
+      ],
+    },
+    outcome: {
+      en: [
+        'Windows and Linux builds, about 90 smoke tests with screenshots, and a live site on Vercel.',
+      ],
+      es: [
+        'Versiones para Windows y Linux, unas 90 pruebas de humo con capturas y un sitio publicado en Vercel.',
+      ],
+    },
+    stack: ['Godot 4', 'GDScript', 'Three.js', 'TypeScript', 'Vite', 'WebAudio', 'Vercel'],
+    links: [{ label: 'scannergame-web.vercel.app', href: 'https://scannergame-web.vercel.app/' }],
+  },
+  {
+    id: 'locationsound',
+    name: {
+      en: 'LocationSound: Android app that maps music',
+      es: 'LocationSound: app Android de música en un mapa',
+    },
+    context: { en: 'Two-person project · 2026', es: 'Proyecto en equipo de dos · 2026' },
+    challenge: {
+      en: 'Detect what is playing in other Android apps and show listening activity on a map.',
+      es: 'Detectar qué está sonando en otras apps de Android y mostrar la actividad musical en un mapa.',
+    },
+    approach: {
+      en: [
+        'Built the native app with Java and Material 3, using NotificationListenerService and MediaSession to detect playback.',
+        'Coordinated with my teammate, who builds the Go backend, using a shared OpenAPI contract.',
+      ],
+      es: [
+        'Construí la app nativa con Java y Material 3, usando NotificationListenerService y MediaSession para detectar la reproducción.',
+        'Me coordiné mediante un contrato OpenAPI compartido con mi compañero, quien desarrolla el backend en Go.',
+      ],
+    },
+    outcome: {
+      en: [
+        'Built a bilingual landing page with Next.js 16, React 19, MapLibre and next-intl, tested with Vitest and Playwright.',
+      ],
+      es: [
+        'Construí una página bilingüe con Next.js 16, React 19, MapLibre y next-intl, con pruebas en Vitest y Playwright.',
+      ],
+    },
+    stack: [
+      'Android',
+      'Java',
+      'Material 3',
+      'OpenAPI',
+      'Next.js',
+      'React',
+      'MapLibre',
+      'next-intl',
+      'Vitest',
+      'Playwright',
+    ],
+    links: [
+      { label: 'locationsound-web.vercel.app', href: 'https://locationsound-web.vercel.app/' },
+    ],
+  },
+  {
     id: 'f2f3',
     name: {
       en: 'F2+F3: screenshot manager for technical Minecraft',
       es: 'F2+F3: gestor de capturas para Minecraft técnico',
     },
     context: {
-      en: 'Personal, open-source product in three repositories: a desktop app, a game mod and its website. Designed, built and released by me.',
-      es: 'Producto personal y open source en tres repositorios: una app de escritorio, un mod del juego y su sitio web. Diseñado, construido y publicado por mí.',
+      en: 'Open-source solo project · 2026. I designed, built and released the desktop app, game mod and website.',
+      es: 'Proyecto personal de código abierto · 2026. Diseñé, construí y publiqué la app de escritorio, el mod del juego y el sitio web.',
     },
     challenge: {
       en: 'Technical players use screenshots as notes: the coordinates, biome and dimension live in the F3 debug overlay, trapped inside the image. Turn a folder of PNGs into searchable data, offline and without making the player change how they play.',
@@ -237,6 +314,35 @@ export const projects: Project[] = [
       },
       { label: 'github.com/MguevaraJ/f2f3-web', href: 'https://github.com/MguevaraJ/f2f3-web' },
     ],
+  },
+  {
+    id: 'devflow',
+    name: {
+      en: 'devflow: multi-agent coding pipeline',
+      es: 'devflow: pipeline multiagente de programación',
+    },
+    context: { en: 'Solo project · 2026', es: 'Proyecto personal · 2026' },
+    challenge: {
+      en: 'Coordinate multiple coding agents and verify their proposed changes before applying them.',
+      es: 'Coordinar varios agentes de programación y verificar los cambios propuestos antes de aplicarlos.',
+    },
+    approach: {
+      en: [
+        'Built a Python pipeline with LangGraph and the Supervisor pattern, pairing Claude with local models served by Ollama.',
+      ],
+      es: [
+        'Construí un pipeline en Python con LangGraph y el patrón Supervisor, combinando Claude con modelos locales servidos por Ollama.',
+      ],
+    },
+    outcome: {
+      en: [
+        'Tests run in a Podman container, and the pipeline applies changes only when the tests pass.',
+      ],
+      es: [
+        'Las pruebas se ejecutan en un contenedor Podman y el pipeline solo aplica los cambios cuando pasan.',
+      ],
+    },
+    stack: ['Python', 'LangGraph', 'Claude', 'Ollama', 'Podman'],
   },
   {
     id: 'portfolio',

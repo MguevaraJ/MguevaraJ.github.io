@@ -5,8 +5,7 @@ import type { Locale } from '@/i18n/locale'
 const copy = {
   en: {
     title: 'Projects',
-    intro:
-      'Selected work. Client code is private, so those are told as case studies; personal projects link to their source.',
+    intro: 'Selected client work and personal projects, with links where available.',
     challenge: 'Challenge',
     approach: 'Approach',
     outcome: 'Outcome',
@@ -15,7 +14,7 @@ const copy = {
   es: {
     title: 'Proyectos',
     intro:
-      'Trabajo seleccionado. El código de clientes es privado, así que esos los cuento como casos de estudio; los proyectos personales enlazan a su código.',
+      'Una selección de trabajos para clientes y proyectos propios, con sus enlaces cuando están disponibles.',
     challenge: 'Reto',
     approach: 'Enfoque',
     outcome: 'Resultado',
